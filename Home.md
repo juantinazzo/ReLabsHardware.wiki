@@ -3,10 +3,10 @@
 
 # Módulos
 
-[ADC](ADQ%207acebb8ac29a4352a76aa3f4130f351c/ADC%20640a26a8c7cb413cb14d326ab5a99391.md)
+[ADC](Modulos/ADC.md)
 
-[DAC](ADQ%207acebb8ac29a4352a76aa3f4130f351c/DAC%205377ff2f623f4e5191b4391822387444.md)
+[DAC](Modulos/DAC.md)
 
-[IO](ADQ%207acebb8ac29a4352a76aa3f4130f351c/IO%2056dd752ccd974b0fa90b9390d6cb9390.md)
+[IO](Modulos/IO.md)
 
 ---
