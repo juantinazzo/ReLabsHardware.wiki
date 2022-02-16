@@ -3,10 +3,10 @@
 
 # Módulos
 
-[ADC](Modulos/ADC.md)
+[ADC](ADC.md)
 
-[DAC](Modulos/DAC.md)
+[DAC](DAC.md)
 
-[IO](Modulos/IO.md)
+[IO](IO.md)
 
 ---
