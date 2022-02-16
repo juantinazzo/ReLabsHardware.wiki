@@ -6,7 +6,7 @@ Los datos se reciben con el siguiente formato frente a un POST en /analogInputs/
 
 POST:
 
-![Untitled](DatosRecibidos/Untitled.png)
+![Untitled](https://user-images.githubusercontent.com/28155846/154346405-e983ba59-dd4d-477e-8e27-479d078292c3.png)
 
 Respuesta:
 
@@ -33,7 +33,7 @@ Respuesta:
 
 POST:
 
-![Untitled](DatosRecibidos/Untitled%201.png)
+![Untitled 1](https://user-images.githubusercontent.com/28155846/154346417-5706da48-8d84-4cb5-98e2-94c51eb00948.png)
 
 Respuesta:
 
@@ -56,7 +56,7 @@ Los datos se reciben con el siguiente formato frente a un POST /analogInputs/ co
 
 POST:
 
-![Untitled](DatosRecibidos/Untitled%202.png)
+![Untitled 2](https://user-images.githubusercontent.com/28155846/154346436-e10ef157-a9d9-45d3-8580-1cf44cc84a01.png)
 
 Respuesta:
 
@@ -79,7 +79,7 @@ Respuesta:
 
 POST:
 
-![Untitled](DatosRecibidos/Untitled%203.png)
+![Untitled 3](https://user-images.githubusercontent.com/28155846/154346444-c20eb22e-1b48-4adb-aaf3-7e84d9bb9fc8.png)
 
 Respuesta:
 
